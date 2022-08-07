@@ -8,12 +8,12 @@ In this project, I will be giving you a walk through on the development of a scr
 
 ## 2. Dataset
 The dataset is publically available on the Kaggle website, and it is from an ongoing cardiovascular study on residents of the town of Framingham, Massachusetts. The classification goal is to predict whether the patient has 10-year risk of future coronary heart disease (CHD).The dataset provides the patients’ information. It includes over 4,000 records and 15 attributes. Variables Each attribute is a potential risk factor. There are both demographic, behavioral and medical risk factors.
-# Attributes:
-# Demographic:
+### Attributes:
+###  Demographic:
 Sex: male or female(Nominal)
 Age: Age of the patient;(Continuous - Although the recorded ages have been truncated to whole numbers, the concept of age is continuous)
 Education: no further information provided
-# Behavioral:
+###  Behavioral:
 Current Smoker: whether or not the patient is a current smoker (Nominal)
 Cigs Per Day: the number of cigarettes that the person smoked on average in one day.(can be considered continuous as one can have any number of cigarettes, even half a cigarette.)
 Information on medical history:
