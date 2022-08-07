@@ -31,3 +31,4 @@ Glucose: glucose level (Continuous)
 ## Target variable to predict:
 10 year risk of coronary heart disease (CHD) - (binary: “1”, means “Yes”, “0” means “No”)
 ## Missing data
+![](https://github.com/BanoShamila/heart-Disease-prediction-/blob/main/images/misform.jpg)
