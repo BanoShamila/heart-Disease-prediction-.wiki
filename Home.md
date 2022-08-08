@@ -1,3 +1,4 @@
+### Group Members: Shamila Rahimi & Razia Ahmadi
 ## Introduction
 Heart disease is the major cause of morbidity and mortality globally: it accounts for more deaths annually than any other cause.  
 Of all heart diseases, coronary heart disease (heart attack) is by far the most common and the most fatal. In the United States, for example, it is estimated that someone has a heart attack every 40 seconds and about 805,000 Americans have a heart attack every year. 
